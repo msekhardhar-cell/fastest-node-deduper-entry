@@ -14,6 +14,6 @@ Built for make.fun bounty.
 This approach is O(N) where N is the number of bytes in the file, and O(L) space where L is the number of unique lines. Using binary strings as keys for the Set avoids UTF-8 decoding overhead where possible.
 
 ## Badges
-- Live make.fun badge: https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg
-- Rank badge: https://make.fun/badge/msekhardhar-cell/fastest-node-deduper-entry/rank.svg
-- Reward badge: https://make.fun/badge/msekhardhar-cell/fastest-node-deduper-entry/reward.svg
+[![make.fun · u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/msekhardhar-cell/fastest-node-deduper-entry/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/msekhardhar-cell/fastest-node-deduper-entry/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
