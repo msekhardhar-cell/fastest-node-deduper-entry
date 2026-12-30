@@ -12,3 +12,8 @@ Built for make.fun bounty.
 7. Write the result to the output file using synchronous writes for speed.
 
 This approach is O(N) where N is the number of bytes in the file, and O(L) space where L is the number of unique lines. Using binary strings as keys for the Set avoids UTF-8 decoding overhead where possible.
+
+## Badges
+- Live make.fun badge: https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg
+- Rank badge: https://make.fun/badge/msekhardhar-cell/fastest-node-deduper-entry/rank.svg
+- Reward badge: https://make.fun/badge/msekhardhar-cell/fastest-node-deduper-entry/reward.svg
