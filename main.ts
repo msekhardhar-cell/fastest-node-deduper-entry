@@ -66,6 +66,8 @@ try {
   // Simple approach: lines do NOT include LF in the Set, but we write them with LF.
   
   const fd = fs.openSync(outputPath, 'w');
+  // Use a single write for better performance if possible, 
+  // but resultLines is an array of Buffers.
   for (const line of resultLines) {
     fs.writeSync(fd, line);
     // Wait, did the line include the LF?
