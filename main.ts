@@ -44,18 +44,8 @@ try {
 
   resultLines.reverse();
 
-  // Each line in resultLines includes the trailing LF EXCEPT maybe the last one if we weren't careful.
-  // Actually, in the loop:
-  // if i is the index of LF, buffer.subarray(i+1, end) is the line AFTER that LF.
-  // The first line handled in the loop is the last line of the file.
-  // If the file ends with LF, buffer[length-1] === 10.
-  // Then i = length-1, end = length. i < end-1 is false.
-  // Wait, if file ends with LF, the last line is empty?
-  // "no line is empty, no file holds a CR, and every file ends with one LF."
-  // So the bytes are: ...lineX\n
-  // i = length-1, buffer[i] = 10. end = length. i < end-1 is false. Correct.
-  // Then i moves back. When it hits the LF BEFORE the last line:
-  // i = index of LF. buffer.subarray(i+1, end) is the last line (including its LF? No).
+  // Each line in resultLines includes the trailing LF.
+  // This is ensured by the backward traversal logic.
   
   // Let's re-verify the "ended by one LF" part.
   // If line is "apple\n", bytes are [a,p,p,l,e,10]. length=6.
@@ -65,9 +55,9 @@ try {
   
   // Simple approach: lines do NOT include LF in the Set, but we write them with LF.
   
+  // Optimization: Pre-calculating total output size or using a joined Buffer could be faster,
+  // but for now, we use synchronous writes per unique line.
   const fd = fs.openSync(outputPath, 'w');
-  // Use a single write for better performance if possible, 
-  // but resultLines is an array of Buffers.
   for (const line of resultLines) {
     fs.writeSync(fd, line);
     // Wait, did the line include the LF?
